@@ -6,12 +6,23 @@ Make sure the virtual machines meet the following requirements
 *	2 vCPUs
 *	20 GB disk space
 *	No swap
-For instructions on how to set up Ubuntu Server 22.04, see the document "Installing Ubuntu 22-04" in this Git repository.
+For instructions on how to set up Ubuntu Server 22.04, see the document "Installing Ubuntu 22-04" in the `docs/` directory.
 For information on getting started with VirtualBox, see this video: https://www.youtube.com/watch?v=4qwUHSaIJdY
 Alternatively, check out my video course "Virtualization for Everyone" for an introduction to different virtualization solution. 
 
-To set up the required tools on the cluster nodes, the following scripts are provided:
+To set up the required tools on the cluster nodes, the following scripts are provided in the `setup/` directory:
 *	setup-container.sh installs containerd. Run this script first
 *	setup-kubetools.sh install the latest version of kubelet, kubeadm and kubectl
 *	setup-kubetool-previousversion.sh installs the previous major version of the kubelet, kubeadm and kubectl. Use this if you want to practice cluster upgrades
 
+## Repository Structure
+
+The files in this repository are organized into the following directories:
+
+*   `configs/`: Contains miscellaneous configuration files.
+*   `docs/`: Contains documentation files.
+*   `history/`: Contains history log files.
+*   `kustomize-demo/`: Contains a demo of kustomize.
+*   `labs/`: Contains scripts and manifests for labs.
+*   `manifests/`: Contains Kubernetes manifest files, organized into subdirectories by resource type.
+*   `setup/`: Contains scripts for setting up the lab environment.
